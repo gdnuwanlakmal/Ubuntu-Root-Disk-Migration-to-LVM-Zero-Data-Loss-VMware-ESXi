@@ -1,5 +1,5 @@
 # Ubuntu Root Disk Migration to LVM (VMware, Zero Data Loss)
-This guide provides a complete, tested, step-by-step process to migrate an Ubuntu system from a standard partition (/dev/sda3) to LVM (/dev/sdb) without any data loss.
+Complete, battle-tested guide to migrate a live Ubuntu 24.04 server from a standard partition to LVM using a second disk on VMware ESXi — with no data loss, minimal downtime, and full troubleshooting coverage.
 
 ## We will:
 
